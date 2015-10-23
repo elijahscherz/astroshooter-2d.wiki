@@ -13,3 +13,4 @@ The existence of the UFO is unexplanable.  However, their advanced behavior and 
 
 ## Fun Facts
 * UFOs cannot destroy [space rocks](https://github.com/elijahscherz/astroshooter-2d/wiki/Space-Rock), providing evidence for their alliance.
+* UFOs cannot quantum leap across deep space.  While the reason behind this is largely unknown, most speculate that the sentient alien life forms do not reenter deep space because they are trying to lower the statistical probability that they will be intercepted by a threat disrupter beam.  This however, is a theory that is hotly debated in the scientific community, and many phsiycologistenistics cannot agree on the true motive behind their elusiveness. 
